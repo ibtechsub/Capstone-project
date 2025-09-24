@@ -1,0 +1,35 @@
+body {
+    background-color: #3A6F43;
+}
+
+.place {
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+}
+
+#Profile {
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+img {
+    border-radius: 50%;
+    justify-content: center;
+    height: 150px;
+    width: 150px;
+}
+
+.image{
+    text-align: center;
+}
+
+.qualification {
+    margin: none;
+    padding: none;
+    display: flex;
+    gap: 25px;
+}
+
+}
